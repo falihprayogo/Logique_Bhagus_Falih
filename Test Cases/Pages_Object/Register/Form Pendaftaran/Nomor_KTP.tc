@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Nomor_KTP</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>13ea9dd3-3b23-4657-b54d-f7d58b9c10ef</testCaseGuid>
+</TestCaseEntity>

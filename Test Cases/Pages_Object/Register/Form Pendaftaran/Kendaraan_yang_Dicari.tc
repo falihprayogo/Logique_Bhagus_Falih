@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Kendaraan_yang_Dicari</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>352beb69-3cb6-48fd-bd25-76692ca81d60</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Jenis_Kendaraan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>264b1783-71c0-4f3a-a1eb-0f2e3a6d96e2</testCaseGuid>
+</TestCaseEntity>

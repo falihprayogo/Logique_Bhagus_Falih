@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>checkBoxKTP</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e0b64cd3-1ac7-4ec8-8c2c-adc7cc2185b4</testCaseGuid>
+</TestCaseEntity>

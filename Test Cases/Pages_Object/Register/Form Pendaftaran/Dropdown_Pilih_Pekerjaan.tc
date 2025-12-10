@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Dropdown_Pilih_Pekerjaan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4793d4b1-4891-4e52-9991-c9eb059214c5</testCaseGuid>
+</TestCaseEntity>
